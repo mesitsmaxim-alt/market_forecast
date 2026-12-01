@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-12-01",
   "status": "WARN",
   "stages": {
     "pre": {
       "status": "WARN",
-      "run_at": "2026-11-19T10:35:53",
+      "run_at": "2026-12-01T16:07:14",
       "checks": [
         {
           "id": "factors.count",
@@ -101,21 +101,21 @@
           "id": "sources.hasznalt_piac_stale",
           "severity": "WARN",
           "ok": true,
-          "message": "a data/hasznalt_piac.json a 2026. október kiadványból való, 7 napja jelent meg (küszöb: 50 nap; újabb: ksh.hu/s/kiserleti-statisztika)",
+          "message": "a data/hasznalt_piac.json a 2026. október kiadványból való, 19 napja jelent meg (küszöb: 50 nap; újabb: ksh.hu/s/kiserleti-statisztika)",
           "details": []
         },
         {
           "id": "sources.top_modellek_stale",
           "severity": "WARN",
           "ok": true,
-          "message": "a data/top_modellek.json 14 napos (küszöb: 45 nap)",
+          "message": "a data/top_modellek.json 26 napos (küszöb: 45 nap)",
           "details": []
         },
         {
           "id": "backtest.fresh",
           "severity": "WARN",
           "ok": true,
-          "message": "a backtest ma futott (generated: 2026-11-19)",
+          "message": "a backtest ma futott (generated: 2026-12-01)",
           "details": []
         },
         {
@@ -129,13 +129,13 @@
     },
     "post": {
       "status": "PASS",
-      "run_at": "2026-11-19T10:35:53",
+      "run_at": "2026-12-01T16:07:14",
       "checks": [
         {
           "id": "dashboard.fresh",
           "severity": "WARN",
           "ok": true,
-          "message": "a dashboard_data.json ma készült (generated: 2026-11-19)",
+          "message": "a dashboard_data.json ma készült (generated: 2026-12-01)",
           "details": []
         },
         {
@@ -233,7 +233,7 @@
           "id": "history.jumps",
           "severity": "WARN",
           "ok": true,
-          "message": "nincs szokatlan ugrás az előző napi futáshoz (2026-11-12) képest, vagy van rá módszertani bejegyzés",
+          "message": "nincs szokatlan ugrás az előző napi futáshoz (2026-11-19) képest, vagy van rá módszertani bejegyzés",
           "details": []
         },
         {

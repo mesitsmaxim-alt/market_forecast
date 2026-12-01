@@ -5,7 +5,7 @@
     "oil_price": {
       "label": "Üzemanyagár (HU, benzin + dízel)",
       "unit": "%",
-      "note": "Kalibrálva: holtankoljak.hu ÉLŐ, napi frissülő adatából, a HU 95-ös benzin+gázolaj átlagár tényleges éves (YoY) változása (2026-11-16 - 2026-11-22 vs. 2025-11-16 - 2025-11-22: +8.1%). Forrás: data/uzemanyagar_elo.json (fetchers/fetch_uzemanyag_elo.py, majd calibrate_factors.py futtatásának eredménye) - ez MINDIG a legfrissebb elérhető árat használja, nem egy befagyott pillanatfelvételt. Alap forgatókönyv: a megfigyelt változás 0%-a (+0.0), mert a trend folytatódása a múltban rosszabbul jelzett előre a nulla változásnál. Forgatókönyv-sáv: ±12.3 (a 12 havi változások szórása, Eurostat HICP üzemanyag, 2016-11–2026-10, n=120).",
+      "note": "Kalibrálva: holtankoljak.hu ÉLŐ, napi frissülő adatából, a HU 95-ös benzin+gázolaj átlagár tényleges éves (YoY) változása (2026-11-30 - 2026-12-06 vs. 2025-11-30 - 2025-12-06: +8.9%). Forrás: data/uzemanyagar_elo.json (fetchers/fetch_uzemanyag_elo.py, majd calibrate_factors.py futtatásának eredménye) - ez MINDIG a legfrissebb elérhető árat használja, nem egy befagyott pillanatfelvételt. Alap forgatókönyv: a megfigyelt változás 0%-a (+0.0), mert a trend folytatódása a múltban rosszabbul jelzett előre a nulla változásnál. Forgatókönyv-sáv: ±12.3 (a 12 havi változások szórása, Eurostat HICP üzemanyag, 2016-11–2026-10, n=120).",
       "scenarios": {
         "pesszimista": -12.3,
         "alap": 0.0,
@@ -45,11 +45,11 @@
     "co2_regulation": {
       "label": "EU CO2-szabályozás szigorodása / ICE-tiltás közeledése",
       "unit": "%/év",
-      "note": "Kalibrálva: EU flotta-CO2 célok (2019/631 rendelet) alapján — a jelenlegi 93.6 g/km célról a 2030-es 49.5 g/km-re 3.1 év alatt szükséges 47.1%-os csökkentés, évesítve (15.1%/év) mint szabályozási nyomás. Függőben lévő javaslatok (nem számolva): 1 db. Forrás: data/co2_szabalyozas.json (kézi adatbevitel).",
+      "note": "Kalibrálva: EU flotta-CO2 célok (2019/631 rendelet) alapján — a jelenlegi 93.6 g/km célról a 2030-es 49.5 g/km-re 3.1 év alatt szükséges 47.1%-os csökkentés, évesítve (15.3%/év) mint szabályozási nyomás. Függőben lévő javaslatok (nem számolva): 1 db. Forrás: data/co2_szabalyozas.json (kézi adatbevitel).",
       "scenarios": {
-        "pesszimista": 11.1,
-        "alap": 15.1,
-        "optimista": 19.1
+        "pesszimista": 11.3,
+        "alap": 15.3,
+        "optimista": 19.3
       }
     },
     "financing_cost": {
@@ -65,7 +65,7 @@
     "consumer_sentiment": {
       "label": "Fogyasztói vásárlási szándék (tartós fogyasztási cikk, EU-felmérés)",
       "unit": "pont",
-      "note": "Kalibrálva: Eurostat ei_bsco_m (\"tartós fogyasztási cikk vásárlási szándék\", HU, szezonálisan igazítva) alapján, a 2026-08–2026-10 3 havi átlagának változása az egy évvel korábbi 3 hónaphoz képest (+8.7 balance-pont). Forrás: data/szentiment.json (calibrate_factors.py futtatásának eredménye). Alap forgatókönyv: a megfigyelt változás 0%-a (+0.0), mert a trend folytatódása a múltban rosszabbul jelzett előre a nulla változásnál. Forgatókönyv-sáv: ±10.5 (a 12 havi változások szórása, 3 havi átlagok, utolsó 10 év, n=120).",
+      "note": "Kalibrálva: Eurostat ei_bsco_m (\"tartós fogyasztási cikk vásárlási szándék\", HU, szezonálisan igazítva) alapján, a 2026-09–2026-11 3 havi átlagának változása az egy évvel korábbi 3 hónaphoz képest (+6.2 balance-pont). Forrás: data/szentiment.json (calibrate_factors.py futtatásának eredménye). Alap forgatókönyv: a megfigyelt változás 0%-a (+0.0), mert a trend folytatódása a múltban rosszabbul jelzett előre a nulla változásnál. Forgatókönyv-sáv: ±10.5 (a 12 havi változások szórása, 3 havi átlagok, utolsó 10 év, n=120).",
       "scenarios": {
         "pesszimista": -10.5,
         "alap": 0.0,
